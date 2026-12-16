@@ -26,6 +26,12 @@ share/python-wheels/
 *.egg
 MANIFEST
 
+# Working Dir Files
+AGENTS.md
+CHANGES.md
+CURRICULUM.md
+PROGRESS.md
+
 # PyInstaller
 #   Usually these files are written by a python script from a template
 #   before PyInstaller builds the exe, so as to inject date/other infos into it.
